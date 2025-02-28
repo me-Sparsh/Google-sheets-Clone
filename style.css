@@ -1,0 +1,287 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    overflow: hidden; 
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+.page-actions-cont {
+    height: 3rem;
+    background-color: #218c74;
+    display: flex;
+    align-items: flex-end;
+    padding-left: 1rem;
+}
+
+.page-action{
+    width: 3.5rem;
+    height: 2rem;
+    text-align: center;
+    color: #f1f2f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.selected-page-action{
+    background-color: #f1f2f6;
+    color: #218c74;
+}
+
+.cellprop-actions-cont{
+    height: 3rem;
+    background-color: #ecf0f1;
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+}
+.cellprop-actions-cont > * {
+    display: inline-block;
+    margin-right: 1rem;
+}
+
+.cellprop-actions-cont > *:hover {
+    cursor: pointer;
+}
+
+.cellprop-actions-cont > select {
+    border: none;
+    border-radius: 2px;
+    outline: none;
+}
+
+.font-family-prop {
+    padding: 0.2rem;
+}
+
+.font-size-prop {
+    padding: 0.2rem;
+}
+
+.formula-actions-cont{
+    height: 2rem;
+    background-color: #ecf0f1;
+    padding-left: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.formula-actions-cont > * {
+    display: inline-block;
+    margin-right: 0.7rem;
+}
+
+.formula-actions-cont > input {
+    border: none;
+    outline: none;
+    height: 70%;
+}
+
+.address-bar {
+    width: 5rem;
+    text-align: center;
+}
+
+.formula-icon {
+    width: 1.2rem;
+}
+
+.formula-bar {
+    width: calc(100vw - 7rem);
+}
+
+.sheet-actions-cont{
+    height: 3rem;
+    background-color: lightcoral;
+    display: flex;
+    align-items: center;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    gap: 1;
+    background-color: #ecf0f1;
+}
+
+.sheet-actions-cont > *{
+    display: inline-block;
+}
+
+.sheet-add-icon {
+    width: 2vw;
+}
+
+.sheet-add-icon:hover {
+    cursor: pointer;
+}
+
+.sheets-folder-cont {
+    display: flex;
+    align-items: center;
+    height: 80%;
+    width: 5rem;
+    width: calc( 100vw - 2vw );
+    overflow: auto;
+}
+
+.sheet-folder {
+    height: 80%;
+    text-decoration: underline;
+    font-weight: bold;
+    text-decoration-thickness: 3px;
+    font-size: 0.9rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sheet-folder:hover{
+    cursor: pointer;
+}
+
+.sheet-content {
+    width: 5rem;
+}
+
+.page-actions-cont { height: 3rem; }
+.cellprop-actions-cont { height: 3rem; }
+.formula-actions-cont { height: 2rem; }
+.grid-tools { height: 2.5rem; }
+
+.grid-cont * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.grid-cont {
+    flex: 1;
+    position: relative;
+    overflow: auto;
+    background-color: #ecf0f1;
+}
+
+.top-left-dummy-box {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 5;
+    background-color: #747d8c;
+    border: 1px solid #dfe4ea;
+}
+
+.address-col-cont {
+    position: sticky;
+    left: 0;
+    z-index: 4;
+    width: 30px; 
+    background: white; 
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.address-row-cont {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: white; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-row {
+    display: flex;
+    white-space: nowrap;
+    min-width: fit-content;
+}
+
+.address-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #dfe4ea;
+    overflow: hidden;
+}
+
+.address-col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #dfe4ea;
+    overflow: hidden;
+}
+
+.cells-cont {
+    position: absolute;
+}
+
+.row-cont {
+    display: flex;
+    white-space: nowrap;
+    min-width: fit-content;
+}
+
+.cell {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dfe4ea;
+    outline: none;
+    overflow: hidden;
+    padding: 0 4px;
+    flex-shrink: 0; 
+    min-width: 100px;
+}
+
+.color-prop {
+    position: relative;
+}
+
+.color-prop > input {
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    cursor: pointer;
+}
+
+.cell:focus {
+    outline: none;
+}
+
+.cell.selected {
+    background-color: #e3f2fd !important;
+    border: 2px solid #1976d2 !important;
+}
+
+.cell.range-selected {
+    background-color: #f0f4c3 !important;
+    border: 1px solid #afb42b !important;
+}
+
+.grid-tools {
+    display: flex;
+    gap: 10px;
+    margin: 0;
+    padding: 5px 10px;
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+.grid-tools button {
+    padding: 4px 8px;
+    background: #218c74;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.grid-tools input {
+    width: 60px;
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
