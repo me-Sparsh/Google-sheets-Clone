@@ -1,7 +1,7 @@
-# Google Sheets-Clone
+# Spreadsheet Engine – Formula Evaluation and Dependency Management
 
 ## Description
-### Build a Google sheets Clone with features :- 
+### Build a Spreadsheet Engine with features :- 
 - Properties Like Bold, Italic, underLine, TextColor, BGColor, etc
 can be applied to each cell (Two-Way Binding).
 - Formula evalutaion In Case the formula detects the cycle, an alert message will pop - up. Implemented cycle detection algorithm using DFS to detect the cycle. (Graph Algo Implemented).
